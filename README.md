@@ -70,11 +70,11 @@ IES Ciudad Jardín · Departamento de Informática
 
 | Fecha | Sesión | UT | Contenido | Tarea / entrega | Material |
 |-------|:------:|----|-----------|-----------------|----------|
-| Mar 24/11 · 08:15‑09:15 | 46 | 4 |  |  |  |
-| Mar 24/11 · 09:15‑10:15 | 47 | 4 |  |  |  |
+| Mar 24/11 · 08:15‑09:15 | 46 | 2 | Visita a instalaciones del CICA |  |  |
+| Mar 24/11 · 09:15‑10:15 | 47 | 2 | Visita a instalaciones del CICA |  |  |
 | Mié 25/11 · 13:45‑14:45 | 48 | 2 | Examen teórico UT2 - DNS |  |  |
-| Vie 27/11 · 10:15‑11:15 | 49 | 4 |  |  |  |
-| Vie 27/11 · 11:45‑12:45 | 50 | 4 |  |  |  |
+| Vie 27/11 · 10:15‑11:15 | 49 | 2 | Dejo tiempo para hacer la tarea de ampliación 2.2 |  |  |
+| Vie 27/11 · 11:45‑12:45 | 50 | 2 | Dejo tiempo para hacer la tarea de ampliación 2.2 |  |  |
 | Mar 01/12 · 08:15‑09:15 | 51 | 4 |  |  |  |
 | Mar 01/12 · 09:15‑10:15 | 52 | 4 |  |  |  |
 | Mié 02/12 · 13:45‑14:45 | 53 | 2 | Examen práctico UT2 - DNS |  |  |
