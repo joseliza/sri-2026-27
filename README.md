@@ -76,7 +76,7 @@ IES Ciudad Jardín · Departamento de Informática
 | Vie 27/11 · 10:15‑11:15 | 49 | 2 | Dejo tiempo para hacer la tarea de ampliación 2.2 |  |  |
 | Vie 27/11 · 11:45‑12:45 | 50 | 2 | Dejo tiempo para hacer la tarea de ampliación 2.2 |  |  |
 | Mar 01/12 · 08:15‑09:15 | 51 | 4 | Unidad 4 - Introducción al servicio FTP. Comenzamos la teoría del servicio FTP |  | [Unidad 4 - Introducción al servicio FTP%0A](/unidades/ut-4-ftp/Unidad%204%20-%20Introducci%C3%B3n%20al%20servicio%20FTP%250A.pdf) |
-| Mar 01/12 · 09:15‑10:15 | 52 | 4 | Unidad 4 - Introducción al servicio FTP |  |  |
+| Mar 01/12 · 09:15‑10:15 | 52 | 4 | Unidad 4 - Introducción al servicio FTP | Práctica guiada: introducción a FTP | [practica-introduccion-ftp](/unidades/ut-4-ftp/practica-introduccion-ftp.zip) |
 | Mié 02/12 · 13:45‑14:45 | 53 | 2 | Examen práctico UT2 - DNS |  |  |
 | Vie 04/12 · 10:15‑11:15 | 54 | 4 |  |  |  |
 | Vie 04/12 · 11:45‑12:45 | 55 | 4 |  |  |  |
