@@ -82,7 +82,7 @@ IES Ciudad Jardín · Departamento de Informática
 | Vie 04/12 · 11:45‑12:45 | 55 | 4 | FTP por tu cuenta: el servidor del aula | En el archivo *.zip tienes el archivo de la práctica autónoma así como el script ftpcli.py (en lab/alumnos) | [practica-introduccion-ftp](/unidades/ut-4-ftp/practica-introduccion-ftp.zip) |
 | Mar 08/12 · 08:15‑09:15 | 56 | 4 | Festivo |  |  |
 | Mar 08/12 · 09:15‑10:15 | 57 | 4 | Festivo |  |  |
-| Mié 09/12 · 13:45‑14:45 | 58 | 4 | Unidad 4 - Introducción al servicio FTP | Seguimos viendo la introducción al funcionamiento del servicio ftp | [Unidad 4 - Introducción al servicio FTP%0A](/unidades/ut-4-ftp/Unidad%204%20-%20Introducci%C3%B3n%20al%20servicio%20FTP%250A.pdf) |
+| Mié 09/12 · 13:45‑14:45 | 58 | 4 | Unidad 4 - Introducción al servicio FTP y servidor VSFTPD | Seguimos viendo la introducción al funcionamiento del servicio ftp | [Unidad 4 - Servidor vsftpd](/unidades/ut-4-ftp/Unidad%204%20-%20Servidor%20vsftpd.pdf) |
 
 ## 📚 Unidades de trabajo
 
