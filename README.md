@@ -83,6 +83,8 @@ IES Ciudad Jardín · Departamento de Informática
 | Mar 08/12 · 08:15‑09:15 | 56 | 4 | Festivo |  |  |
 | Mar 08/12 · 09:15‑10:15 | 57 | 4 | Festivo |  |  |
 | Mié 09/12 · 13:45‑14:45 | 58 | 4 | Unidad 4 - Introducción al servicio FTP y servidor VSFTPD | Seguimos viendo la introducción al funcionamiento del servicio ftp | [Unidad 4 - Servidor vsftpd](/unidades/ut-4-ftp/Unidad%204%20-%20Servidor%20vsftpd.pdf) |
+| Vie 11/12 · 10:15‑11:15 | 59 | 4 | Unidad 4 - Servidor VSFTPD | Sigo explicando las opciones del servidor Vsftpd y lo vais probando en vuestros equipos |  |
+| Vie 11/12 · 11:45‑12:45 | 60 | 4 | Unidad 4 - Servidor VSFTPD | Sigo explicando las opciones del servidor Vsftpd y lo vais probando en vuestros equipos |  |
 
 ## 📚 Unidades de trabajo
 
