@@ -85,6 +85,8 @@ IES Ciudad Jardín · Departamento de Informática
 | Mié 09/12 · 13:45‑14:45 | 58 | 4 | Unidad 4 - Introducción al servicio FTP y servidor VSFTPD | Seguimos viendo la introducción al funcionamiento del servicio ftp | [Unidad 4 - Servidor vsftpd](/unidades/ut-4-ftp/Unidad%204%20-%20Servidor%20vsftpd.pdf) |
 | Vie 11/12 · 10:15‑11:15 | 59 | 4 | Unidad 4 - Servidor VSFTPD | Sigo explicando las opciones del servidor Vsftpd y lo vais probando en vuestros equipos |  |
 | Vie 11/12 · 11:45‑12:45 | 60 | 4 | Unidad 4 - Servidor VSFTPD | Sigo explicando las opciones del servidor Vsftpd y lo vais probando en vuestros equipos |  |
+| Mar 15/12 · 08:15‑09:15 | 61 | 4 | Termino de explicar el servidor vsftpd y propongo ejercicio para practicarlo en clase |  | [Ejercicio_vsftpd_alumno](/unidades/ut-4-ftp/Ejercicio_vsftpd_alumno.pdf) |
+| Mar 15/12 · 09:15‑10:15 | 62 | 4 | Seguís con la puesta en funcionamiento del servidor vsftpd |  |  |
 
 ## 📚 Unidades de trabajo
 
