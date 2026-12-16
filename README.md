@@ -85,8 +85,9 @@ IES Ciudad Jardín · Departamento de Informática
 | Mié 09/12 · 13:45‑14:45 | 58 | 4 | Unidad 4 - Introducción al servicio FTP y servidor VSFTPD | Seguimos viendo la introducción al funcionamiento del servicio ftp | [Unidad 4 - Servidor vsftpd](/unidades/ut-4-ftp/Unidad%204%20-%20Servidor%20vsftpd.pdf) |
 | Vie 11/12 · 10:15‑11:15 | 59 | 4 | Unidad 4 - Servidor VSFTPD | Sigo explicando las opciones del servidor Vsftpd y lo vais probando en vuestros equipos |  |
 | Vie 11/12 · 11:45‑12:45 | 60 | 4 | Unidad 4 - Servidor VSFTPD | Sigo explicando las opciones del servidor Vsftpd y lo vais probando en vuestros equipos |  |
-| Mar 15/12 · 08:15‑09:15 | 61 | 4 | Termino de explicar el servidor vsftpd:<br />7. Creación de cuentas de usuario<br />8. Enjaular a los usuarios (chroot)<br />Hacéis actividad 2. |  | [Unidad 4 - Servidor vsftpd](/unidades/ut-4-ftp/Unidad%204%20-%20Servidor%20vsftpd.pdf) |
-| Mar 15/12 · 09:15‑10:15 | 62 | 4 | Os propongo un ejercicio para practicar el funcionamiento del servidor vsftpd |  | [Ejercicio_vsftpd_alumno](/unidades/ut-4-ftp/Ejercicio_vsftpd_alumno.pdf) |
+| Mar 15/12 · 08:15‑09:15 | 61 | 4 | Termino de explicar el servidor vsftpd:<br />7. Creación de cuentas de usuario<br />8. Enjaular a los usuarios (chroot) |  | [Unidad 4 - Servidor vsftpd](/unidades/ut-4-ftp/Unidad%204%20-%20Servidor%20vsftpd.pdf) |
+| Mar 15/12 · 09:15‑10:15 | 62 | 4 | Hacéis actividad 2 de los apuntes del servidor vsftpd |  | [Ejercicio_vsftpd_alumno](/unidades/ut-4-ftp/Ejercicio_vsftpd_alumno.pdf) |
+| Mié 16/12 · 13:45‑14:45 | 63 | 4 | Os propongo un ejercicio para practicar el funcionamiento del servidor vsftpd.<br />Me ayudáis a la preparación de vuestro equipo para gestión remota mediante Ansible:<br />wget -qO- http://10.3.129.90:8000/preparar-equipo.sh \| bash |  | [Ejercicio_vsftpd_alumno](/unidades/ut-4-ftp/Ejercicio_vsftpd_alumno.pdf) |
 
 ## 📚 Unidades de trabajo
 
