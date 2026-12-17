@@ -7,7 +7,7 @@ IES Ciudad Jardín · Departamento de Informática
 - **Duración:** 175 horas (5 horas semanales): 124 h en el centro y 51 h en la fase de formación en empresa (del 2 de marzo al 21 de mayo)
 - **Profesorado:** José Manuel Lizana Jiménez, María del Carmen González Labado
 
-- **Programación didáctica:** [Versión aprobada (PDF)](/programacion/Programacion_0375_2026-2027.pdf) · aprobada el 16/11/2026
+- **Programación didáctica:** [Versión aprobada (PDF)](/programacion/Programacion_0375_2026-2027.pdf) · aprobada el 17/12/2026
 
 ## 🗂️ Planificación diaria
 
@@ -88,6 +88,8 @@ IES Ciudad Jardín · Departamento de Informática
 | Mar 15/12 · 08:15‑09:15 | 61 | 4 | Termino de explicar el servidor vsftpd:<br />7. Creación de cuentas de usuario<br />8. Enjaular a los usuarios (chroot) |  | [Unidad 4 - Servidor vsftpd](/unidades/ut-4-ftp/Unidad%204%20-%20Servidor%20vsftpd.pdf) |
 | Mar 15/12 · 09:15‑10:15 | 62 | 4 | Hacéis actividad 2 de los apuntes del servidor vsftpd |  | [Ejercicio_vsftpd_alumno](/unidades/ut-4-ftp/Ejercicio_vsftpd_alumno.pdf) |
 | Mié 16/12 · 13:45‑14:45 | 63 | 4 | Os propongo un ejercicio para practicar el funcionamiento del servidor vsftpd.<br />Me ayudáis a la preparación de vuestro equipo para gestión remota mediante Ansible:<br />wget -qO- http://10.3.129.90:8000/preparar-equipo.sh \| bash |  | [Ejercicio_vsftpd_alumno](/unidades/ut-4-ftp/Ejercicio_vsftpd_alumno.pdf) |
+| Vie 18/12 · 10:15‑11:15 | 64 | 4 | Os propongo un ejercicio para practicar el funcionamiento del servidor vsftpd. |  | [Ejercicio_vsftpd_alumno](/unidades/ut-4-ftp/Ejercicio_vsftpd_alumno.pdf) |
+| Vie 18/12 · 11:45‑12:45 | 65 | 4 | Os propongo un ejercicio para practicar el funcionamiento del servidor vsftpd. |  |  |
 
 ## 📚 Unidades de trabajo
 
